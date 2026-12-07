@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Metabase Copy Table",
+  "version": "2.0.0",
+  "description": "One-click copy of a Metabase question's full result set, ready to paste into Sheets, Excel, Docs or Slack.",
+  "minimum_chrome_version": "102",
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+
+  "permissions": ["scripting", "storage", "clipboardWrite"],
+  "optional_host_permissions": ["https://*/*", "http://*/*"],
+
+  "background": { "service_worker": "background.js" },
+
+  "action": {
+    "default_title": "Metabase Copy Table",
+    "default_popup": "popup.html",
+    "default_icon": { "16": "icons/icon16.png", "48": "icons/icon48.png" }
+  },
+
+  "commands": {
+    "copy-table": {
+      "suggested_key": { "default": "Alt+Shift+C", "mac": "Alt+Shift+C" },
+      "description": "Copy the current Metabase table"
+    }
+  }
+}

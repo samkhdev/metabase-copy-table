@@ -1,0 +1,35 @@
+:root {
+  --fg: #1f2933; --muted: #6b7785; --line: #e3e8ee; --accent: #509ee3; --accent-hover: #3f8bd0; --bg: #fff;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --fg: #e6ebf0; --muted: #98a4b0; --line: #2d3640; --bg: #161b21; }
+}
+* { box-sizing: border-box; }
+body { width: 320px; margin: 0; padding: 14px 16px; background: var(--bg); color: var(--fg);
+       font: 13px/1.45 system-ui, -apple-system, sans-serif; }
+header { display: flex; align-items: center; gap: 8px; margin-bottom: 10px; }
+h1 { font-size: 15px; margin: 0; }
+h2 { font-size: 11px; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); margin: 0 0 6px; }
+section { padding: 10px 0; border-top: 1px solid var(--line); }
+p { margin: 0 0 8px; }
+label { display: flex; gap: 8px; align-items: flex-start; margin: 4px 0; cursor: pointer; }
+label input { margin-top: 2px; }
+button { width: 100%; padding: 8px; border: 0; border-radius: 6px; background: var(--accent); color: #fff;
+         font: 600 13px system-ui, sans-serif; cursor: pointer; }
+button:hover { background: var(--accent-hover); }
+button.secondary { background: transparent; color: var(--fg); border: 1px solid var(--line); }
+ul { list-style: none; margin: 0; padding: 0; }
+li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 4px 0; word-break: break-all; }
+li button { width: auto; padding: 2px 8px; font-weight: 400; background: transparent; color: var(--muted);
+            border: 1px solid var(--line); }
+.muted { color: var(--muted); }
+.small { font-size: 12px; margin: 6px 0 0; }
+.small:empty { display: none; }
+.row { display: flex; gap: 6px; }
+.row input { flex: 1; min-width: 0; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px;
+             background: var(--bg); color: var(--fg); font: 13px system-ui, sans-serif; }
+.row button { width: auto; padding: 6px 12px; }
+footer { padding-top: 10px; border-top: 1px solid var(--line); font-size: 12px; }
+kbd { font: 11px ui-monospace, monospace; padding: 1px 4px; border: 1px solid var(--line); border-radius: 4px; }
+a { color: var(--accent); }

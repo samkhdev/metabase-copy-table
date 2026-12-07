@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="icons/icon48.png" alt="" width="24" height="24">
+    <h1>Metabase Copy Table</h1>
+  </header>
+
+  <section>
+    <h2>Metabase URL</h2>
+    <form id="default-form" class="row">
+      <input type="url" id="default-url" placeholder="https://metabase.example.com" required>
+      <button type="submit" id="default-save">Save</button>
+    </form>
+    <p id="default-status" class="muted small"></p>
+  </section>
+
+  <section id="site">
+    <p id="site-status" class="muted">Checking this tab…</p>
+    <button id="site-toggle" type="button" hidden></button>
+  </section>
+
+  <section>
+    <h2>Options</h2>
+    <label><input type="checkbox" id="includeHeader"> Include header row</label>
+    <label><input type="checkbox" id="richCopy"> Also copy as a formatted table (for Docs, Slack, email)</label>
+  </section>
+
+  <section>
+    <h2>Enabled sites</h2>
+    <ul id="origins"></ul>
+  </section>
+
+  <footer class="muted">
+    Shortcut: <kbd id="shortcut">Alt+Shift+C</kbd> ·
+    <a href="#" id="change-shortcut">Change</a>
+  </footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>
